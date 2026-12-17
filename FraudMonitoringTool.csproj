@@ -9,6 +9,8 @@
   <ItemGroup>
     <None Include=".claude\skills\internal-payout-fraud-tool-engineer\skill.md" />
     <None Include=".claude\skills\references\baseline-and-redis-patterns.md" />
+    <None Include=".claude\skills\references\remediation-patterns.md" />
+    <None Include=".claude\skills\vapt-security-audit\skill.md" />
   </ItemGroup>
 
 </Project>
