@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include=".claude\skills\internal-payout-fraud-tool-engineer\skill.md" />
+    <None Include=".claude\skills\references\baseline-and-redis-patterns.md" />
+  </ItemGroup>
+
+</Project>
